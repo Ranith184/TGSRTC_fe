@@ -1,0 +1,188 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f4f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+  text-align: center;
+}
+
+select, button, input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+.ticket-details {
+  margin-top: 30px;
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.ticket-details h2 {
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.qr-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Ticket count adjustment */
+.ticket-count {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ticket-count button {
+  width: 32px;
+  height: 32px;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 0;
+}
+
+.ticket-count span {
+  font-size: 18px;
+}
+.ticket-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.ticket-box {
+  display: inline-block;
+  padding: 1.5rem;
+  border: 2px solid #38a3a5;
+  border-radius: 15px;
+  background-color: #f0fff1;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.ticket-box p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+.payment-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.payment-methods label {
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.fare-summary {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.pay-button {
+  padding: 10px 20px;
+  background-color: #38a3a5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.payment-methods {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.payment-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 120px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-option.selected {
+  border-color: #38a3a5;
+  background-color: #e7fdfb;
+}
+
+.payment-option input {
+  display: none;
+}
+
+.payment-logo {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+.fare-summary {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.pay-button {
+  padding: 10px 20px;
+  background-color: #38a3a5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.ticket-success {
+  padding: 2rem;
+  text-align: center;
+}
